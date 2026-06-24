@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Python 进阶学习笔记</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">Py</span>
+          <div>
+            <h1>Python 进阶</h1>
+            <p>随堂笔记 · 图片 · 作业</p>
+          </div>
+        </div>
+
+        <label class="search-box">
+          <span>搜索</span>
+          <input id="searchInput" type="search" placeholder="面向对象、装饰器、链表..." autocomplete="off">
+        </label>
+
+        <nav id="courseNav" class="course-nav" aria-label="课程导航"></nav>
+      </aside>
+
+      <main class="content-area">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Python Advanced Notes</p>
+            <h2 id="pageTitle">学习总览</h2>
+          </div>
+        </header>
+
+        <section id="overview" class="overview">
+          <div class="hero-panel">
+            <div>
+              <p class="eyebrow">7 天进阶路线</p>
+              <h3>从面向对象到数据结构，把随堂笔记、配图和作业收进一个可检索的学习站。</h3>
+            </div>
+            <div class="stats">
+              <div><strong>8</strong><span>核心笔记</span></div>
+              <div><strong>7+</strong><span>作业练习</span></div>
+              <div><strong>30+</strong><span>笔记图片</span></div>
+            </div>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="panel">
+              <h3>知识主线</h3>
+              <div class="mindmap">
+                <details open>
+                  <summary>面向对象</summary>
+                  <p>概述、类与对象、封装、继承、多态、抽象类、类方法和静态方法。</p>
+                </details>
+                <details open>
+                  <summary>闭包和装饰器</summary>
+                  <p>函数名作用、闭包、nonlocal、装饰器参数和多层装饰。</p>
+                </details>
+                <details open>
+                  <summary>多线程和网络编程</summary>
+                  <p>Socket、客户端/服务端、文件上传、进程、线程和共享数据。</p>
+                </details>
+                <details open>
+                  <summary>进阶语法</summary>
+                  <p>生成器、迭代器、property、上下文管理器和正则表达式。</p>
+                </details>
+                <details open>
+                  <summary>数据结构和算法</summary>
+                  <p>时间复杂度、顺序表、链表、排序、二分查找和二叉树。</p>
+                </details>
+              </div>
+            </section>
+
+            <section class="panel">
+              <h3>推荐复习顺序</h3>
+              <ol class="roadmap">
+                <li><button data-open-note="review">先读复习笔记，建立整体地图</button></li>
+                <li><button data-open-note="day01-note">回到 Day01/Day02 补齐 OOP 基础</button></li>
+                <li><button data-open-note="day03-note">再看闭包、装饰器和深浅拷贝</button></li>
+                <li><button data-open-note="day06-note">最后集中刷链表、排序、二叉树</button></li>
+              </ol>
+            </section>
+
+            <section class="panel full">
+              <h3>全部资源</h3>
+              <div id="resourceGrid" class="resource-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <article id="reader" class="reader" hidden>
+          <div id="readerMeta" class="reader-meta"></div>
+          <div id="markdownContent" class="markdown-body"></div>
+        </article>
+      </main>
+
+      <aside class="toc-panel">
+        <h2>当前目录</h2>
+        <div id="tocList" class="toc-list"></div>
+      </aside>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
